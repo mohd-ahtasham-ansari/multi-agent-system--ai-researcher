@@ -1,0 +1,18 @@
+# Core LLM / Agent Framework
+langchain
+langchain-core
+langchain-openai
+langgraph
+
+# Research Tools
+langchain-tavily
+beautifulsoup4
+requests
+lxml
+
+# Configuration and Validation
+python-dotenv
+pydantic
+
+# Retry Handling
+tenacity
